@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOPE Preparations – House of Progressive Education</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Noto+Nastaliq+Urdu&family=Source+Serif+4:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green:#1a6b1a; --green-dark:#0f4a0f; --green-light:#e8f5e8; --green-mid:#2d8a2d;
+  --yellow:#f5c518; --yellow-dark:#c49b00; --yellow-light:#fffbea;
+  --red:#c0392b; --red-dark:#8e1a12; --red-light:#fdecea;
+  --white:#ffffff; --off-white:#f9f8f4; --dark:#111;
+  --gray:#6b7280; --light-gray:#f3f4f6; --border:#e0e0e0;
+  --font-head:'Oswald',sans-serif; --font-body:'DM Sans',sans-serif;
+  --radius:10px; --shadow:0 4px 24px rgba(0,0,0,0.09);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:var(--font-body);background:var(--off-white);color:var(--dark);overflow-x:hidden;}
+.page{display:none;} .page.active{display:block;}
+/* NAV */
+nav{background:var(--green-dark);padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.3);}
+.nav-logo{display:flex;align-items:center;gap:10px;padding:10px 0;cursor:pointer;}
+.logo-circle{width:46px;height:46px;background:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:18px;font-weight:700;color:var(--green-dark);border:2px solid var(--yellow);}
+.nav-logo span{font-family:var(--font-head);color:var(--white);font-size:1.3rem;letter-spacing:1px;}
+.nav-logo small{color:var(--yellow);font-size:0.65rem;display:block;letter-spacing:1.5px;font-family:var(--font-body);}
+.nav-links{display:flex;gap:4px;align-items:center;}
+.nav-links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:0.82rem;padding:6px 12px;border-radius:6px;transition:.2s;font-weight:500;}
+.nav-links a:hover,.nav-links a.active{background:rgba(255,255,255,.15);color:var(--white);}
+.nav-cta{background:var(--yellow);color:var(--green-dark)!important;font-weight:700!important;border-radius:6px!important;}
+.nav-cta:hover{background:#e0b010!important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;}
+.hamburger span{width:24px;height:2px;background:white;border-radius:2px;transition:.3s;}
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--green-dark) 0%,#1a5e1a 50%,#0a3a0a 100%);min-height:88vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:4rem 2rem 3rem;}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");}
+.hero-content{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.hero-badge{display:inline-block;background:var(--yellow);color:var(--green-dark);font-size:0.75rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:1px;margin-bottom:1rem;font-family:var(--font-head);}
+.hero h1{font-family:var(--font-head);font-size:3.2rem;color:var(--white);line-height:1.1;margin-bottom:0.6rem;font-weight:700;}
+.hero h1 span{color:var(--yellow);}
+.hero-sub{color:rgba(255,255,255,.8);font-size:1rem;margin-bottom:1.5rem;line-height:1.7;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2rem;}
+.hero-tag{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:var(--white);font-size:0.75rem;padding:4px 12px;border-radius:20px;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-primary{background:var(--yellow);color:var(--green-dark);border:none;padding:12px 28px;border-radius:var(--radius);font-weight:700;font-size:0.92rem;cursor:pointer;font-family:var(--font-head);letter-spacing:.5px;transition:.2s;}
+.btn-primary:hover{background:#e0b010;transform:translateY(-1px);}
+.btn-outline{background:transparent;color:var(--white);border:2px solid rgba(255,255,255,.4);padding:12px 28px;border-radius:var(--radius);font-weight:600;font-size:0.92rem;cursor:pointer;transition:.2s;}
+.btn-outline:hover{border-color:white;background:rgba(255,255,255,.1);}
+.hero-right{display:flex;flex-direction:column;gap:14px;}
+.stat-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1rem 1.25rem;backdrop-filter:blur(4px);}
+.stat-card h3{font-family:var(--font-head);font-size:1.8rem;color:var(--yellow);margin-bottom:2px;}
+.stat-card p{color:rgba(255,255,255,.7);font-size:0.82rem;}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.hero-contact{background:rgba(0,0,0,.25);border-radius:var(--radius);padding:1rem;display:flex;flex-direction:column;gap:6px;}
+.hero-contact a{color:var(--yellow);font-size:0.88rem;text-decoration:none;display:flex;align-items:center;gap:8px;}
+/* SECTIONS */
+section{padding:4rem 2rem;}
+.section-inner{max-width:1100px;margin:0 auto;}
+.section-label{font-size:0.75rem;font-weight:700;letter-spacing:2px;color:var(--green);text-transform:uppercase;margin-bottom:8px;}
+.section-title{font-family:var(--font-head);font-size:2.2rem;color:var(--dark);margin-bottom:0.5rem;}
+.section-title span{color:var(--red);}
+.section-line{width:50px;height:4px;background:var(--yellow);border-radius:2px;margin-bottom:2rem;}
+/* COURSES */
+.courses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+.course-card{background:var(--white);border-radius:var(--radius);border:1.5px solid var(--border);overflow:hidden;transition:.25s;cursor:pointer;}
+.course-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--green);}
+.course-card-top{background:var(--green-dark);padding:1.25rem;position:relative;}
+.course-card-top h3{font-family:var(--font-head);color:var(--white);font-size:1.15rem;letter-spacing:.5px;}
+.course-card-top .badge{background:var(--yellow);color:var(--green-dark);font-size:0.68rem;font-weight:700;padding:2px 8px;border-radius:10px;position:absolute;top:12px;right:12px;}
+.course-card-body{padding:1rem 1.25rem;}
+.course-card-body p{font-size:0.85rem;color:var(--gray);line-height:1.6;margin-bottom:10px;}
+.course-meta{display:flex;gap:10px;flex-wrap:wrap;}
+.course-meta span{font-size:0.75rem;background:var(--green-light);color:var(--green-dark);padding:3px 10px;border-radius:20px;font-weight:500;}
+/* FACULTY */
+.faculty-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.faculty-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);overflow:hidden;text-align:center;transition:.2s;}
+.faculty-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.faculty-avatar{width:80px;height:80px;border-radius:50%;background:var(--green-light);margin:1.25rem auto 0.75rem;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:1.8rem;color:var(--green-dark);border:3px solid var(--yellow);}
+.faculty-card h4{font-family:var(--font-head);font-size:1rem;color:var(--dark);margin-bottom:2px;}
+.faculty-card .subj{font-size:0.75rem;color:var(--white);background:var(--green);padding:3px 10px;border-radius:10px;display:inline-block;margin-bottom:8px;}
+.faculty-card p{font-size:0.78rem;color:var(--gray);padding:0 1rem 1rem;line-height:1.5;}
+/* FEE TABLE */
+.fee-table{width:100%;border-collapse:collapse;background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.fee-table th{background:var(--green-dark);color:var(--white);padding:14px 16px;text-align:left;font-family:var(--font-head);font-size:0.9rem;letter-spacing:.5px;}
+.fee-table td{padding:12px 16px;border-bottom:1px solid var(--border);font-size:0.88rem;}
+.fee-table tr:last-child td{border-bottom:none;}
+.fee-table tr:nth-child(even) td{background:var(--green-light);}
+.fee-badge{background:var(--yellow);color:var(--green-dark);font-size:0.72rem;font-weight:700;padding:2px 8px;border-radius:10px;}
+/* SCHEDULE */
+.schedule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;}
+.schedule-card{background:var(--white);border-radius:var(--radius);border-left:4px solid var(--green);padding:1rem 1.25rem;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.schedule-card h4{font-family:var(--font-head);font-size:0.95rem;color:var(--green-dark);margin-bottom:6px;}
+.schedule-card .time{font-size:0.85rem;color:var(--gray);display:flex;flex-direction:column;gap:3px;}
+.schedule-card .time strong{color:var(--dark);}
+/* ADMISSION FORM */
+.form-card{background:var(--white);border-radius:var(--radius);padding:2rem;box-shadow:var(--shadow);max-width:700px;margin:0 auto;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-grid.full{grid-template-columns:1fr;}
+.form-group{display:flex;flex-direction:column;gap:6px;}
+.form-group label{font-size:0.82rem;font-weight:500;color:var(--gray);}
+.form-group input,.form-group select,.form-group textarea{padding:10px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:0.9rem;font-family:var(--font-body);transition:.2s;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--green);}
+.form-group textarea{min-height:80px;resize:vertical;}
+.submit-btn{background:var(--green-dark);color:var(--white);border:none;padding:13px 32px;border-radius:var(--radius);font-weight:700;font-size:1rem;cursor:pointer;width:100%;font-family:var(--font-head);letter-spacing:.5px;margin-top:8px;transition:.2s;}
+.submit-btn:hover{background:var(--green);}
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.contact-info{display:flex;flex-direction:column;gap:16px;}
+.contact-item{display:flex;gap:14px;align-items:flex-start;}
+.contact-icon{width:44px;height:44px;background:var(--green-light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;}
+.contact-item h4{font-weight:600;font-size:0.9rem;margin-bottom:2px;}
+.contact-item p,.contact-item a{font-size:0.85rem;color:var(--gray);text-decoration:none;}
+.whatsapp-btn{background:#25D366;color:white;border:none;padding:14px 24px;border-radius:var(--radius);font-weight:700;font-size:1rem;cursor:pointer;width:100%;font-family:var(--font-head);letter-spacing:.5px;display:flex;align-items:center;justify-content:center;gap:10px;transition:.2s;}
+.whatsapp-btn:hover{background:#1da852;}
+.map-placeholder{background:var(--green-light);border-radius:var(--radius);height:240px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;border:2px dashed var(--green);}
+.map-placeholder p{color:var(--green-dark);font-weight:600;}
+.map-placeholder small{color:var(--gray);font-size:0.8rem;text-align:center;}
+/* FOOTER */
+footer{background:var(--green-dark);color:rgba(255,255,255,.75);padding:3rem 2rem 1.5rem;}
+.footer-inner{max-width:1100px;margin:0 auto;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.footer-brand h3{font-family:var(--font-head);color:var(--white);font-size:1.4rem;margin-bottom:8px;}
+.footer-brand p{font-size:0.82rem;line-height:1.6;max-width:280px;}
+.footer-col h4{font-family:var(--font-head);color:var(--yellow);font-size:0.95rem;margin-bottom:10px;letter-spacing:.5px;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:6px;}
+.footer-col ul li{font-size:0.82rem;}
+.footer-col ul li a{color:rgba(255,255,255,.7);text-decoration:none;transition:.2s;}
+.footer-col ul li a:hover{color:var(--yellow);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.footer-bottom p{font-size:0.78rem;}
+/* ANNOUNCEMENTS */
+.announce-list{display:flex;flex-direction:column;gap:14px;}
+.announce-item{background:var(--white);border-radius:var(--radius);padding:1rem 1.25rem;border-left:4px solid var(--red);box-shadow:0 2px 8px rgba(0,0,0,.05);display:flex;gap:14px;align-items:flex-start;}
+.announce-date{background:var(--red-light);color:var(--red-dark);font-size:0.7rem;font-weight:700;padding:4px 8px;border-radius:6px;text-align:center;min-width:50px;line-height:1.4;}
+.announce-body h4{font-weight:600;font-size:0.92rem;margin-bottom:3px;}
+.announce-body p{font-size:0.82rem;color:var(--gray);}
+/* STUDENT PORTAL */
+.portal-page{background:var(--off-white);min-height:100vh;}
+.portal-header{background:var(--green-dark);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;}
+.portal-header h2{font-family:var(--font-head);color:var(--white);font-size:1.2rem;}
+.portal-user{display:flex;align-items:center;gap:10px;}
+.user-avatar{width:36px;height:36px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;color:var(--green-dark);}
+.logout-btn{background:rgba(255,255,255,.15);color:white;border:none;padding:6px 14px;border-radius:6px;cursor:pointer;font-size:0.8rem;}
+.portal-content{max-width:1100px;margin:0 auto;padding:2rem;}
+.portal-tabs{display:flex;gap:8px;margin-bottom:1.5rem;flex-wrap:wrap;}
+.ptab{background:var(--white);border:1.5px solid var(--border);border-radius:8px;padding:8px 18px;cursor:pointer;font-size:0.85rem;font-weight:500;transition:.2s;}
+.ptab.active{background:var(--green-dark);color:var(--white);border-color:var(--green-dark);}
+.ptab-content{display:none;} .ptab-content.active{display:block;}
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;}
+.note-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);padding:1rem;transition:.2s;cursor:pointer;}
+.note-card:hover{border-color:var(--green);box-shadow:0 2px 12px rgba(0,0,0,.08);}
+.note-card .note-icon{font-size:1.8rem;margin-bottom:8px;}
+.note-card h4{font-size:0.9rem;font-weight:600;margin-bottom:4px;}
+.note-card .note-meta{font-size:0.75rem;color:var(--gray);margin-bottom:10px;}
+.note-card .download-btn{background:var(--green-light);color:var(--green-dark);border:none;padding:6px 14px;border-radius:6px;font-size:0.78rem;font-weight:600;cursor:pointer;width:100%;}
+.note-card .download-btn:hover{background:var(--green);color:white;}
+/* TEST */
+.quiz-card{background:var(--white);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);max-width:700px;}
+.quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border);}
+.quiz-header h3{font-family:var(--font-head);font-size:1.1rem;}
+.timer-badge{background:var(--red-light);color:var(--red-dark);font-weight:700;font-size:1rem;padding:6px 14px;border-radius:8px;}
+.question-box{margin-bottom:1.5rem;}
+.question-box .q-num{font-size:0.75rem;color:var(--gray);margin-bottom:6px;font-weight:500;}
+.question-box .q-text{font-size:0.95rem;font-weight:500;margin-bottom:14px;line-height:1.5;}
+.options{display:flex;flex-direction:column;gap:8px;}
+.option{background:var(--light-gray);border:1.5px solid var(--border);border-radius:8px;padding:10px 14px;cursor:pointer;font-size:0.88rem;transition:.2s;display:flex;align-items:center;gap:10px;}
+.option:hover{border-color:var(--green);background:var(--green-light);}
+.option.selected{border-color:var(--green);background:var(--green-light);font-weight:500;}
+.option.correct{border-color:#16a34a;background:#dcfce7;}
+.option.wrong{border-color:var(--red);background:var(--red-light);}
+.option-dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--gray);display:flex;align-items:center;justify-content:center;font-size:0.65rem;flex-shrink:0;}
+.option.selected .option-dot{border-color:var(--green);background:var(--green);color:white;}
+.quiz-nav{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;}
+.quiz-nav button{background:var(--green-dark);color:white;border:none;padding:10px 22px;border-radius:8px;cursor:pointer;font-weight:600;}
+.progress-bar{background:var(--border);height:6px;border-radius:3px;margin-bottom:1rem;overflow:hidden;}
+.progress-fill{background:var(--green);height:100%;border-radius:3px;transition:.3s;}
+/* RESULTS */
+.result-card{background:var(--white);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--border);margin-bottom:12px;}
+.result-score{font-family:var(--font-head);font-size:2rem;color:var(--green);}
+/* ADMIN PANEL */
+.admin-page{background:#f0f4f0;min-height:100vh;}
+.admin-layout{display:grid;grid-template-columns:220px 1fr;min-height:calc(100vh - 60px);}
+.admin-sidebar{background:var(--green-dark);padding:1.5rem 0;}
+.sidebar-item{padding:10px 20px;color:rgba(255,255,255,.7);cursor:pointer;font-size:0.85rem;font-weight:500;display:flex;align-items:center;gap:10px;transition:.2s;border-left:3px solid transparent;}
+.sidebar-item:hover{background:rgba(255,255,255,.1);color:white;}
+.sidebar-item.active{background:rgba(255,255,255,.12);color:white;border-left-color:var(--yellow);}
+.sidebar-section{font-size:0.68rem;font-weight:700;color:rgba(255,255,255,.35);padding:12px 20px 4px;letter-spacing:1.5px;text-transform:uppercase;}
+.admin-main{padding:2rem;overflow-y:auto;}
+.admin-panel{display:none;} .admin-panel.active{display:block;}
+.admin-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;}
+.admin-header h2{font-family:var(--font-head);font-size:1.4rem;}
+.admin-btn{background:var(--green-dark);color:white;border:none;padding:9px 20px;border-radius:8px;cursor:pointer;font-size:0.85rem;font-weight:600;}
+.admin-card{background:white;border-radius:var(--radius);padding:1.5rem;box-shadow:0 2px 10px rgba(0,0,0,.06);margin-bottom:1.5rem;}
+.admin-card h3{font-family:var(--font-head);font-size:1rem;margin-bottom:1rem;color:var(--green-dark);}
+.upload-zone{border:2px dashed var(--green);border-radius:var(--radius);padding:2rem;text-align:center;cursor:pointer;transition:.2s;background:var(--green-light);}
+.upload-zone:hover{background:#d4edda;}
+.upload-zone p{color:var(--green-dark);font-weight:600;margin-bottom:4px;}
+.upload-zone small{color:var(--gray);}
+.admin-input,.admin-select,.admin-textarea{width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:8px;font-family:var(--font-body);font-size:0.88rem;margin-bottom:10px;transition:.2s;}
+.admin-input:focus,.admin-select:focus,.admin-textarea:focus{outline:none;border-color:var(--green);}
+.admin-textarea{min-height:90px;resize:vertical;}
+.admin-grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.admin-table{width:100%;border-collapse:collapse;}
+.admin-table th{background:var(--green-light);color:var(--green-dark);padding:10px 14px;text-align:left;font-size:0.8rem;font-weight:700;letter-spacing:.5px;}
+.admin-table td{padding:10px 14px;border-bottom:1px solid var(--border);font-size:0.83rem;}
+.admin-table tr:hover td{background:#f9fbf9;}
+.status-badge{font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:10px;}
+.status-active{background:#dcfce7;color:#15803d;}
+.status-pending{background:#fef9c3;color:#854d0e;}
+.status-inactive{background:var(--red-light);color:var(--red-dark);}
+.stat-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:1.5rem;}
+.stat-mini{background:white;border-radius:var(--radius);padding:1rem;border-left:4px solid var(--green);}
+.stat-mini h4{font-size:1.6rem;font-family:var(--font-head);color:var(--green-dark);}
+.stat-mini p{font-size:0.75rem;color:var(--gray);margin-top:2px;}
+/* LOGIN */
+.login-page{min-height:100vh;background:linear-gradient(135deg,var(--green-dark),#0a3a0a);display:flex;align-items:center;justify-content:center;padding:2rem;}
+.login-card{background:white;border-radius:16px;padding:2.5rem;width:100%;max-width:400px;box-shadow:0 20px 60px rgba(0,0,0,.2);}
+.login-logo{text-align:center;margin-bottom:1.5rem;}
+.login-logo .l-circle{width:70px;height:70px;border-radius:50%;background:var(--green-light);border:3px solid var(--yellow);margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:2rem;font-weight:700;color:var(--green-dark);}
+.login-logo h2{font-family:var(--font-head);color:var(--green-dark);font-size:1.3rem;}
+.login-logo p{font-size:0.8rem;color:var(--gray);margin-top:2px;}
+.login-tabs{display:flex;margin-bottom:1.5rem;border:1.5px solid var(--border);border-radius:8px;overflow:hidden;}
+.login-tab{flex:1;padding:9px;text-align:center;cursor:pointer;font-size:0.83rem;font-weight:500;transition:.2s;}
+.login-tab.active{background:var(--green-dark);color:white;}
+.login-form{display:flex;flex-direction:column;gap:12px;}
+.login-form input{padding:11px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:0.9rem;font-family:var(--font-body);transition:.2s;}
+.login-form input:focus{outline:none;border-color:var(--green);}
+.login-btn{background:var(--green-dark);color:white;border:none;padding:12px;border-radius:8px;font-weight:700;font-size:0.95rem;cursor:pointer;font-family:var(--font-head);transition:.2s;}
+.login-btn:hover{background:var(--green);}
+.back-link{text-align:center;margin-top:1rem;font-size:0.8rem;color:var(--gray);cursor:pointer;}
+.back-link span{color:var(--green);text-decoration:underline;}
+/* NOTICE SCROLL */
+.ticker{background:var(--yellow);padding:8px 0;overflow:hidden;white-space:nowrap;}
+.ticker-inner{display:inline-block;animation:ticker 25s linear infinite;}
+.ticker-inner span{font-size:0.82rem;font-weight:600;color:var(--green-dark);padding:0 40px;}
+@keyframes ticker{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+/* MISC */
+.section-alt{background:var(--white);}
+.tag-red{background:var(--red);color:white;font-size:0.68rem;font-weight:700;padding:2px 8px;border-radius:10px;margin-left:8px;vertical-align:middle;}
+.empty-state{text-align:center;padding:3rem;color:var(--gray);}
+.empty-state p{font-size:0.9rem;}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:999;align-items:center;justify-content:center;padding:1rem;}
+.modal-overlay.open{display:flex;}
+.modal{background:white;border-radius:16px;padding:2rem;max-width:500px;width:100%;max-height:90vh;overflow-y:auto;position:relative;}
+.modal h3{font-family:var(--font-head);font-size:1.2rem;margin-bottom:1rem;color:var(--green-dark);}
+.modal-close{position:absolute;top:14px;right:14px;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--gray);}
+.score-display{text-align:center;padding:1.5rem;background:var(--green-light);border-radius:var(--radius);margin-bottom:1rem;}
+.score-display h2{font-family:var(--font-head);font-size:2.5rem;color:var(--green-dark);}
+.score-display p{color:var(--gray);}
+/* TOAST */
+.toast{position:fixed;bottom:20px;right:20px;background:var(--green-dark);color:white;padding:12px 20px;border-radius:10px;font-size:0.88rem;font-weight:500;z-index:9999;transform:translateY(80px);opacity:0;transition:.3s;}
+.toast.show{transform:translateY(0);opacity:1;}
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero{padding:3rem 1rem 2rem;min-height:auto;}
+  .hero-content{grid-template-columns:1fr;gap:2rem;}
+  .nav-links{display:none;position:fixed;inset:0;background:var(--green-dark);flex-direction:column;align-items:center;justify-content:center;gap:12px;z-index:999;}
+  .nav-links.open{display:flex;}
+  .hamburger{display:flex;}
+  .hero h1{font-size:2.2rem;}
+  .form-grid{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .admin-layout{grid-template-columns:1fr;}
+  .admin-sidebar{display:none;}
+  .stat-cards{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- ===================== LOGIN PAGE ===================== -->
+<div class="page active" id="page-login">
+<div class="login-page">
+  <div class="login-card">
+    <div class="login-logo">
+      <div class="l-circle">H</div>
+      <h2>HOPE Preparations</h2>
+      <p>House of Progressive Education · Sahiwal</p>
+    </div>
+    <div class="login-tabs">
+      <div class="login-tab active" onclick="setLoginTab('student',this)">Student Login</div>
+      <div class="login-tab" onclick="setLoginTab('admin',this)">Admin Login</div>
+    </div>
+    <div class="login-form" id="login-form">
+      <input type="text" id="login-id" placeholder="Student ID / Username">
+      <input type="password" id="login-pass" placeholder="Password">
+      <button class="login-btn" onclick="doLogin()">Login to Portal</button>
+    </div>
+    <div class="back-link" onclick="showPage('page-main')">← <span>Continue to Main Website</span></div>
+  </div>
+</div>
+</div>
+
+<!-- ===================== MAIN WEBSITE ===================== -->
+<div class="page" id="page-main">
+<!-- NAV -->
+<nav>
+  <div class="nav-logo" onclick="scrollToTop()">
+    <div class="logo-circle">H</div>
+    <div><span>HOPE</span><small>PREPARATIONS · SAHIWAL</small></div>
+  </div>
+  <div class="nav-links" id="nav-links">
+    <a href="#courses" onclick="closeNav()">Courses</a>
+    <a href="#faculty" onclick="closeNav()">Faculty</a>
+    <a href="#fees" onclick="closeNav()">Fee Structure</a>
+    <a href="#schedule" onclick="closeNav()">Schedule</a>
+    <a href="#admission" onclick="closeNav()">Admission</a>
+    <a href="#contact" onclick="closeNav()">Contact</a>
+    <a href="#" onclick="showPage('page-login');closeNav()">Student Login</a>
+    <a href="#" class="nav-cta" onclick="showPage('page-login');closeNav()">Enroll Now</a>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>📢 Admissions Open — Session 2025</span>
+    <span>🎓 CSS / PMS / PCS Full Programs Available</span>
+    <span>📞 Contact: 0345-7345203 | 0321-7345203</span>
+    <span>🏫 05-Q Masjid Shuhada Chowk, Farid Town, Sahiwal</span>
+    <span>📢 Admissions Open — Session 2025</span>
+    <span>🎓 CSS / PMS / PCS Full Programs Available</span>
+    <span>📞 Contact: 0345-7345203 | 0321-7345203</span>
+    <span>🏫 05-Q Masjid Shuhada Chowk, Farid Town, Sahiwal</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div>
+      <div class="hero-badge">HOUSE OF PROGRESSIVE EDUCATION</div>
+      <h1>Your Path to<br><span>Civil Service</span><br>Starts Here</h1>
+      <p class="hero-sub">Expert coaching for CSS, PMS, PCS, IELTS & One Paper Exams. Producing Pakistan's top civil servants since years. Under the supervision of <strong>Asif Naveed</strong>.</p>
+      <div class="hero-tags">
+        <span class="hero-tag">CSS / PMS</span>
+        <span class="hero-tag">PCS / FPSC</span>
+        <span class="hero-tag">IELTS / PTE</span>
+        <span class="hero-tag">One Paper MCQs</span>
+        <span class="hero-tag">LAT / GAT / ISSB</span>
+        <span class="hero-tag">Online & On-Campus</span>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="document.getElementById('admission').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+        <button class="btn-outline" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">View Courses</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="stat-row">
+        <div class="stat-card"><h3>500+</h3><p>Students Enrolled</p></div>
+        <div class="stat-card"><h3>10+</h3><p>Years of Excellence</p></div>
+        <div class="stat-card"><h3>12+</h3><p>Expert Faculty</p></div>
+        <div class="stat-card"><h3>95%</h3><p>Success Rate</p></div>
+      </div>
+      <div class="hero-contact">
+        <a href="https://wa.me/923457345203">📱 WhatsApp: 0345-7345203</a>
+        <a href="tel:03217345203">📞 Call: 0321-7345203</a>
+        <a href="tel:0404555203">☎️ Landline: 040-4555203</a>
+        <a href="#">📍 05-Q Masjid Shuhada Chowk, Farid Town, Sahiwal</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANNOUNCEMENTS -->
+<section style="padding:2.5rem 2rem;background:var(--light-gray);">
+  <div class="section-inner">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+      <div class="section-label" style="margin:0;">📢 Latest Announcements</div>
+      <button onclick="showPage('page-login')" style="background:none;border:1px solid var(--green);color:var(--green);padding:5px 14px;border-radius:6px;font-size:0.8rem;cursor:pointer;font-weight:600;">View All in Portal</button>
+    </div>
+    <div class="announce-list">
+      <div class="announce-item">
+        <div class="announce-date">Mar<br>31</div>
+        <div class="announce-body"><h4>New Batch Starting — CSS/PMS 2025</h4><p>Fresh batch for CSS/PMS comprehensive program begins April 5. Seats limited — register now.</p></div>
+      </div>
+      <div class="announce-item">
+        <div class="announce-date">Mar<br>28</div>
+        <div class="announce-body"><h4>IELTS Mock Test — This Sunday</h4><p>Free mock IELTS test for enrolled students. Bring your roll number slip.</p></div>
+      </div>
+      <div class="announce-item">
+        <div class="announce-date">Mar<br>25</div>
+        <div class="announce-body"><h4>LAT Preparations — Last Date to Enroll</h4><p>30-day intensive LAT preparation program. Last date of enrollment: April 2, 2025.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="section-alt">
+  <div class="section-inner">
+    <div class="section-label">What We Offer</div>
+    <h2 class="section-title">Our <span>Courses</span></h2>
+    <div class="section-line"></div>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-card-top"><div class="badge">Most Popular</div><h3>CSS / PMS / PCS</h3></div>
+        <div class="course-card-body"><p>Complete preparation for Central Superior Services, Provincial Management Services & Provincial Civil Services examinations.</p><div class="course-meta"><span>12 Months</span><span>On-Campus + Online</span><span>All Subjects</span></div></div>
+      </div>
+      <div class="course-card">
+        <div class="course-card-top" style="background:#1a4a8a;"><h3>FPSC / PPSC / NTS</h3></div>
+        <div class="course-card-body"><p>Comprehensive coaching for federal and provincial public service commission exams including One Paper MCQs.</p><div class="course-meta"><span>3 Months</span><span>Online via LMS</span><span>MCQs Focus</span></div></div>
+      </div>
+      <div class="course-card">
+        <div class="course-card-top" style="background:#7b1f1f;"><h3>IELTS / PTE / TOEFL</h3></div>
+        <div class="course-card-body"><p>Academic, General, UKVI & Life Skills. Certified by British Council & IDP. Expert trainer Sir Akmal Zia.</p><div class="course-meta"><span>8 Weeks</span><span>Academic & General</span><span>Mock Tests</span></div></div>
+      </div>
+      <div class="course-card">
+        <div class="course-card-top" style="background:#4a3a00;"><h3>Spoken English</h3></div>
+        <div class="course-card-body"><p>Unlock fluency in English speaking, listening, reading & writing. 8-week intensive program.</p><div class="course-meta"><span>8 Weeks</span><span>Daily Practice</span><span>All Levels</span></div></div>
+      </div>
+      <div class="course-card">
+        <div class="course-card-top" style="background:#1a5e5e;"><h3>LAT / GAT / PMA / ISSB</h3></div>
+        <div class="course-card-body"><p>Law Admission Test, Graduate Assessment Test, PMA Long Course & ISSB preparation with expert faculty.</p><div class="course-meta"><span>30 Days</span><span>Intensive</span><span>Mock Tests</span></div></div>
+      </div>
+      <div class="course-card">
+        <div class="course-card-top" style="background:#3a1a5e;"><h3>Computer Courses</h3></div>
+        <div class="course-card-body"><p>Computer Sciences & IT training, Computer Skills & Training under Sir Muhammad Amir & Sir Babar Ali.</p><div class="course-meta"><span>3 Months</span><span>Practical</span><span>Certificate</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECTS -->
+<section>
+  <div class="section-inner">
+    <div class="section-label">Subjects We Teach</div>
+    <h2 class="section-title">Expert <span>Subject Teaching</span></h2>
+    <div class="section-line"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      {['Computer Science','Urdu','Mathematics','General Knowledge','Islamiyat','Pakistan Studies','Indo-Pak History','Islamic History','Quran Class','Everyday Sciences','English Grammar','Current Affairs'].map(s=>`<span style="background:var(--white);border:1.5px solid var(--green);color:var(--green-dark);padding:8px 18px;border-radius:25px;font-size:0.85rem;font-weight:500;">${s}</span>`).join('')}
+    </div>
+  </div>
+</section>
+
+<!-- FACULTY -->
+<section id="faculty" class="section-alt">
+  <div class="section-inner">
+    <div class="section-label">Our Team</div>
+    <h2 class="section-title">Expert <span>Faculty</span></h2>
+    <div class="section-line"></div>
+    <div class="faculty-grid">
+      <div class="faculty-card">
+        <div class="faculty-avatar">AN</div>
+        <h4>Asif Naveed</h4>
+        <span class="subj">Director</span>
+        <p>Founder & Director of HOPE Preparations. Visionary educator building Pakistan's future civil servants.</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-avatar">AZ</div>
+        <h4>Sir Akmal Zia</h4>
+        <span class="subj">IELTS / English</span>
+        <p>EST English BPS-15, Govt. Punjab. Certified Expert English Trainer from British Council. M.Phil Linguistics (UoSWL).</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-avatar">AS</div>
+        <h4>Asim Shabir</h4>
+        <span class="subj">Everyday Sciences</span>
+        <p>Enumerator PSER Urban Unit Govt. Punjab. MSc Zoology GCUF. Qualified PCS Exams. 2+ years mentoring.</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-avatar">MA</div>
+        <h4>Sir Muhammad Amir</h4>
+        <span class="subj">Computer Science</span>
+        <p>Subject Specialist BPS-17 in Computer Sciences & IT. More than 10 years mentoring experience.</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-avatar">BA</div>
+        <h4>Sir Babar Ali</h4>
+        <span class="subj">Computer Skills</span>
+        <p>Instructor / IPO BPS-14 TEVTA Sahiwal. PhD Scholar Management Sciences UoSWL. Member TEVTA Punjab curriculum committee.</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-avatar">WF</div>
+        <h4>Sir M. Waleed Fazal</h4>
+        <span class="subj">General Knowledge</span>
+        <p>Crime Scene Inspector BS-17, PFSA HOME Dept. Govt. Punjab. 10+ years mentoring for competitive exams.</p>
+      </div>
+      <div class="faculty-card">
+        <div class="faculty-avatar">MI</div>
+        <h4>Sir Manzoor Ishaq</h4>
+        <span class="subj">Mathematics</span>
+        <p>Lecturer Mathematics GCUF Sahiwal. PhD Scholar Mathematics GCUF. 5+ years mentoring aspirants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEE STRUCTURE -->
+<section id="fees">
+  <div class="section-inner">
+    <div class="section-label">Transparent Pricing</div>
+    <h2 class="section-title">Fee <span>Structure</span></h2>
+    <div class="section-line"></div>
+    <div style="overflow-x:auto;">
+    <table class="fee-table">
+      <thead><tr><th>Program / Course</th><th>Monthly Fee</th><th>Registration</th><th>Duration</th><th>Mode</th></tr></thead>
+      <tbody>
+        <tr><td><strong>CSS / PMS Full Program</strong> <span class="fee-badge">Most Popular</span></td><td>Rs. 5,000</td><td>Rs. 2,000</td><td>12 Months</td><td>On-Campus + Online</td></tr>
+        <tr><td><strong>PCS / One Paper MCQs</strong></td><td>Rs. 4,000</td><td>Rs. 1,500</td><td>3 Months</td><td>Online via LMS</td></tr>
+        <tr><td><strong>FPSC / PPSC / NTS</strong></td><td>Rs. 3,500</td><td>Rs. 1,000</td><td>3 Months</td><td>Online + On-Campus</td></tr>
+        <tr><td><strong>IELTS / PTE Preparation</strong></td><td>Rs. 4,500</td><td>Rs. 1,500</td><td>8 Weeks</td><td>On-Campus</td></tr>
+        <tr><td><strong>Spoken English Course</strong></td><td>Rs. 3,000</td><td>Rs. 1,000</td><td>8 Weeks</td><td>On-Campus</td></tr>
+        <tr><td><strong>LAT / GAT / ISSB</strong></td><td>Rs. 3,500</td><td>Rs. 1,000</td><td>30 Days</td><td>On-Campus + LMS</td></tr>
+        <tr><td><strong>Computer Skills & Training</strong></td><td>Rs. 2,500</td><td>Rs. 500</td><td>3 Months</td><td>On-Campus</td></tr>
+        <tr><td><strong>Single Subject</strong></td><td>Rs. 2,000</td><td>Rs. 500</td><td>Per Session</td><td>On-Campus</td></tr>
+        <tr><td><strong>Quran Class</strong></td><td>Rs. 1,000</td><td>Rs. 0</td><td>Ongoing</td><td>On-Campus</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="margin-top:1rem;font-size:0.82rem;color:var(--gray);background:var(--yellow-light);padding:10px 16px;border-radius:8px;border-left:3px solid var(--yellow);">
+      ⚠️ Only registered & enrolled students have access to the Student Portal, daily notes, and online tests. Fees may vary. Contact us for exact details.
+    </p>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="section-alt">
+  <div class="section-inner">
+    <div class="section-label">Class Timings</div>
+    <h2 class="section-title">Daily <span>Schedule</span></h2>
+    <div class="section-line"></div>
+    <div class="schedule-grid">
+      <div class="schedule-card"><h4>Preparations Time</h4><div class="time"><span><strong>7:00 AM – 3:00 PM</strong></span><span>Online via LMS</span></div></div>
+      <div class="schedule-card" style="border-left-color:var(--red);"><h4>Lecture Time</h4><div class="time"><span><strong>3:00 PM – 7:00 PM</strong></span><span>On-Campus & Online</span></div></div>
+      <div class="schedule-card" style="border-left-color:var(--yellow-dark);"><h4>Morning Session</h4><div class="time"><span><strong>8:00 AM – 10:00 AM</strong></span><span>Special CSS Batch</span></div></div>
+      <div class="schedule-card" style="border-left-color:#1a4a8a;"><h4>Evening Session</h4><div class="time"><span><strong>5:00 PM – 7:00 PM</strong></span><span>IELTS & Spoken English</span></div></div>
+      <div class="schedule-card" style="border-left-color:#4a3a00;"><h4>Weekend Classes</h4><div class="time"><span><strong>Sat: 10:00 AM – 2:00 PM</strong></span><span>Revision & Mock Tests</span></div></div>
+      <div class="schedule-card" style="border-left-color:#3a1a5e;"><h4>Quran & Islamiyat</h4><div class="time"><span><strong>After Fajr Prayer</strong></span><span>On-Campus</span></div></div>
+    </div>
+    <p style="margin-top:1rem;font-size:0.82rem;color:var(--gray);">Each class has its own dedicated timing. Enrolled students receive personalized schedule upon registration.</p>
+  </div>
+</section>
+
+<!-- ADMISSION FORM -->
+<section id="admission">
+  <div class="section-inner">
+    <div class="section-label">Join HOPE Preparations</div>
+    <h2 class="section-title">Admission <span>Form</span></h2>
+    <div class="section-line"></div>
+    <div class="form-card">
+      <div class="form-grid">
+        <div class="form-group"><label>Full Name *</label><input type="text" id="f-name" placeholder="Your full name"></div>
+        <div class="form-group"><label>Father's Name *</label><input type="text" id="f-fname" placeholder="Father's name"></div>
+        <div class="form-group"><label>CNIC / B-Form *</label><input type="text" id="f-cnic" placeholder="e.g. 36501-XXXXXXX-X"></div>
+        <div class="form-group"><label>Date of Birth</label><input type="date" id="f-dob"></div>
+        <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" id="f-phone" placeholder="03XX-XXXXXXX"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" id="f-email" placeholder="your@email.com"></div>
+        <div class="form-group"><label>Last Qualification *</label><input type="text" id="f-qual" placeholder="e.g. BSc, MA, MBA..."></div>
+        <div class="form-group"><label>Program Applying For *</label>
+          <select id="f-prog">
+            <option value="">-- Select Program --</option>
+            <option>CSS / PMS Full Program</option>
+            <option>PCS / One Paper MCQs</option>
+            <option>FPSC / PPSC / NTS</option>
+            <option>IELTS / PTE Preparation</option>
+            <option>Spoken English Course</option>
+            <option>LAT / GAT / ISSB</option>
+            <option>Computer Skills & Training</option>
+            <option>Single Subject</option>
+            <option>Quran Class</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-grid full" style="margin-top:10px;">
+        <div class="form-group"><label>Preferred Class Mode</label>
+          <select id="f-mode"><option>On-Campus</option><option>Online via LMS</option><option>Both</option></select>
+        </div>
+        <div class="form-group"><label>Additional Message (optional)</label><textarea id="f-msg" placeholder="Any questions or special requirements?"></textarea></div>
+      </div>
+      <button class="submit-btn" onclick="submitAdmission()">Submit Application →</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-alt">
+  <div class="section-inner">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Contact <span>Us</span></h2>
+    <div class="section-line"></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item"><div class="contact-icon">📍</div><div><h4>Address</h4><p>05-Q Masjid Shuhada Chowk, Farid Town, Sahiwal</p></div></div>
+        <div class="contact-item"><div class="contact-icon">📱</div><div><h4>WhatsApp</h4><a href="https://wa.me/923457345203">0345-7345203</a></div></div>
+        <div class="contact-item"><div class="contact-icon">📞</div><div><h4>Phone</h4><a href="tel:03217345203">0321-7345203</a><br><a href="tel:0404555203">040-4555203</a></div></div>
+        <div class="contact-item"><div class="contact-icon">🌐</div><div><h4>Facebook</h4><a href="https://facebook.com/HOPEPreparations" target="_blank">facebook.com/HOPEPreparations</a></div></div>
+        <a class="whatsapp-btn" href="https://wa.me/923457345203?text=Hello! I want to know about admissions at HOPE Preparations." target="_blank">💬 Chat on WhatsApp Now</a>
+      </div>
+      <div>
+        <div class="map-placeholder">
+          <span style="font-size:2.5rem;">📍</span>
+          <p>HOPE Preparations</p>
+          <small>05-Q Masjid Shuhada Chowk<br>Farid Town, Sahiwal</small>
+          <a href="https://maps.google.com?q=Masjid+Shuhada+Farid+Town+Sahiwal" target="_blank" style="margin-top:10px;background:var(--green);color:white;padding:8px 18px;border-radius:8px;text-decoration:none;font-size:0.82rem;font-weight:600;">Open in Google Maps →</a>
+        </div>
+        <div style="background:var(--white);border-radius:var(--radius);padding:1.25rem;margin-top:14px;border:1px solid var(--border);">
+          <h4 style="font-family:var(--font-head);color:var(--green-dark);margin-bottom:10px;font-size:0.95rem;">Office Hours</h4>
+          <div style="display:flex;flex-direction:column;gap:6px;font-size:0.83rem;color:var(--gray);">
+            <div style="display:flex;justify-content:space-between;"><span>Monday – Friday</span><strong>8:00 AM – 7:00 PM</strong></div>
+            <div style="display:flex;justify-content:space-between;"><span>Saturday</span><strong>9:00 AM – 2:00 PM</strong></div>
+            <div style="display:flex;justify-content:space-between;"><span>Sunday</span><strong>Closed</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>HOPE Preparations</h3>
+        <p>House of Progressive Education — Producing Pakistan's top civil servants and professionals since years. Under the supervision of Asif Naveed.</p>
+        <div style="margin-top:12px;font-size:0.8rem;">
+          <div style="color:var(--yellow);font-weight:600;margin-bottom:4px;">Contact</div>
+          <div>📞 0345-7345203 | 0321-7345203 | 040-4555203</div>
+          <div style="margin-top:3px;">📍 05-Q Masjid Shuhada Chowk, Farid Town, Sahiwal</div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#fees">Fee Structure</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#admission">Apply Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Portal</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('page-login')">Student Login</a></li>
+          <li><a href="#" onclick="showPage('page-login')">Admin Panel</a></li>
+          <li><a href="#" onclick="showPage('page-login')">Daily Notes</a></li>
+          <li><a href="#" onclick="showPage('page-login')">Online Tests</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 HOPE Preparations — House of Progressive Education, Sahiwal. All rights reserved.</p>
+      <p style="color:var(--yellow);font-size:0.75rem;">HOPE MAKES POSSIBLE</p>
+    </div>
+  </div>
+</footer>
+</div><!-- end page-main -->
+
+<!-- ===================== STUDENT PORTAL ===================== -->
+<div class="page" id="page-student">
+<div class="portal-page">
+  <div class="portal-header">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <div class="logo-circle" style="width:34px;height:34px;font-size:14px;">H</div>
+      <h2>HOPE Student Portal</h2>
+    </div>
+    <div class="portal-user">
+      <div class="user-avatar" id="student-avatar">S</div>
+      <span style="color:rgba(255,255,255,.8);font-size:0.82rem;" id="student-name">Student</span>
+      <button class="logout-btn" onclick="doLogout()">Logout</button>
+    </div>
+  </div>
+  <div class="portal-content">
+    <div class="portal-tabs">
+      <div class="ptab active" onclick="switchPTab('notes',this)">📚 Daily Notes</div>
+      <div class="ptab" onclick="switchPTab('tests',this)">📝 Online Tests</div>
+      <div class="ptab" onclick="switchPTab('results',this)">🏆 My Results</div>
+      <div class="ptab" onclick="switchPTab('schedule',this)">🕐 Schedule</div>
+      <div class="ptab" onclick="switchPTab('announcements',this)">📢 Notices</div>
+      <div class="ptab" onclick="switchPTab('newspaper',this)">📰 Daily Newspaper</div>
+    </div>
+
+    <!-- NOTES TAB -->
+    <div class="ptab-content active" id="ptab-notes">
+      <div style="display:flex;gap:10px;margin-bottom:1rem;flex-wrap:wrap;">
+        <select id="subject-filter" onchange="filterNotes()" style="padding:8px 12px;border:1.5px solid var(--border);border-radius:8px;font-size:0.85rem;background:white;min-width:160px;">
+          <option value="">All Subjects</option>
+          <option>Computer Science</option><option>Mathematics</option><option>Urdu</option>
+          <option>General Knowledge</option><option>Islamiyat</option><option>Pakistan Studies</option>
+          <option>Indo-Pak History</option><option>Islamic History</option><option>Everyday Sciences</option>
+          <option>Quran Class</option><option>English / IELTS</option><option>Current Affairs</option>
+        </select>
+        <input id="note-search" oninput="filterNotes()" type="text" placeholder="Search notes..." style="padding:8px 12px;border:1.5px solid var(--border);border-radius:8px;font-size:0.85rem;background:white;min-width:200px;">
+      </div>
+      <div class="notes-grid" id="notes-grid"></div>
+    </div>
+
+    <!-- TESTS TAB -->
+    <div class="ptab-content" id="ptab-tests">
+      <div id="test-list-view">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;" id="tests-grid"></div>
+      </div>
+      <div id="test-taking-view" style="display:none;max-width:700px;">
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <h3 id="quiz-title">Quiz Title</h3>
+            <div class="timer-badge" id="quiz-timer">30:00</div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="quiz-progress" style="width:0%"></div></div>
+          <div class="question-box">
+            <div class="q-num" id="q-num">Question 1 of 10</div>
+            <div class="q-text" id="q-text">Loading...</div>
+            <div class="options" id="q-options"></div>
+          </div>
+          <div class="quiz-nav">
+            <button onclick="prevQuestion()" style="background:var(--gray);">← Previous</button>
+            <span style="font-size:0.82rem;color:var(--gray);" id="q-counter">1/10</span>
+            <button onclick="nextQuestion()">Next →</button>
+          </div>
+        </div>
+        <button onclick="submitQuiz()" style="margin-top:1rem;background:var(--red);color:white;border:none;padding:11px 24px;border-radius:8px;font-weight:700;cursor:pointer;font-size:0.9rem;">Submit Test</button>
+        <button onclick="cancelQuiz()" style="margin-top:1rem;margin-left:10px;background:none;border:1px solid var(--border);padding:11px 24px;border-radius:8px;cursor:pointer;font-size:0.9rem;">Cancel</button>
+      </div>
+    </div>
+
+    <!-- RESULTS TAB -->
+    <div class="ptab-content" id="ptab-results">
+      <div id="results-list"></div>
+    </div>
+
+    <!-- SCHEDULE TAB -->
+    <div class="ptab-content" id="ptab-schedule">
+      <div style="background:white;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);">
+        <h3 style="font-family:var(--font-head);color:var(--green-dark);margin-bottom:1rem;">Class Schedule</h3>
+        <div class="schedule-grid">
+          <div class="schedule-card"><h4>Preparations (Online)</h4><div class="time"><strong>7:00 AM – 3:00 PM</strong><span>Daily via LMS</span></div></div>
+          <div class="schedule-card" style="border-left-color:var(--red);"><h4>Lectures (On-Campus)</h4><div class="time"><strong>3:00 PM – 7:00 PM</strong><span>Daily Interactive</span></div></div>
+          <div class="schedule-card" style="border-left-color:var(--yellow-dark);"><h4>IELTS / English</h4><div class="time"><strong>5:00 PM – 7:00 PM</strong><span>Weekdays</span></div></div>
+          <div class="schedule-card" style="border-left-color:#4a3a00;"><h4>Weekend Revision</h4><div class="time"><strong>Saturday 10 AM – 2 PM</strong><span>Mock Tests & Review</span></div></div>
+          <div class="schedule-card" style="border-left-color:#3a1a5e;"><h4>Computer Classes</h4><div class="time"><strong>10:00 AM – 12:00 PM</strong><span>Mon/Wed/Fri</span></div></div>
+          <div class="schedule-card" style="border-left-color:#1a4a8a;"><h4>Quran & Islamiyat</h4><div class="time"><strong>After Fajr</strong><span>Daily on-campus</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANNOUNCEMENTS TAB -->
+    <div class="ptab-content" id="ptab-announcements">
+      <div id="announce-portal-list"></div>
+    </div>
+
+    <!-- NEWSPAPER TAB -->
+    <div class="ptab-content" id="ptab-newspaper">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;" id="newspaper-grid"></div>
+    </div>
+  </div>
+</div>
+</div><!-- end page-student -->
+
+<!-- ===================== ADMIN PANEL ===================== -->
+<div class="page" id="page-admin">
+<div class="admin-page">
+  <div class="portal-header">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <div class="logo-circle" style="width:34px;height:34px;font-size:14px;">H</div>
+      <h2>HOPE Admin Panel</h2>
+    </div>
+    <div class="portal-user">
+      <div class="user-avatar" style="background:var(--red);">A</div>
+      <span style="color:rgba(255,255,255,.8);font-size:0.82rem;">Admin</span>
+      <button class="logout-btn" onclick="doLogout()">Logout</button>
+    </div>
+  </div>
+  <div class="admin-layout">
+    <!-- SIDEBAR -->
+    <div class="admin-sidebar">
+      <div class="sidebar-section">Dashboard</div>
+      <div class="sidebar-item active" onclick="switchAdmin('dashboard',this)">📊 Dashboard</div>
+      <div class="sidebar-section">Content</div>
+      <div class="sidebar-item" onclick="switchAdmin('upload-notes',this)">📚 Upload Notes</div>
+      <div class="sidebar-item" onclick="switchAdmin('upload-newspaper',this)">📰 Daily Newspaper</div>
+      <div class="sidebar-item" onclick="switchAdmin('announcements',this)">📢 Announcements</div>
+      <div class="sidebar-section">Tests</div>
+      <div class="sidebar-item" onclick="switchAdmin('create-test',this)">✏️ Create Test</div>
+      <div class="sidebar-item" onclick="switchAdmin('test-results',this)">🏆 Test Results</div>
+      <div class="sidebar-section">Students</div>
+      <div class="sidebar-item" onclick="switchAdmin('enrollments',this)">👥 Enrollments</div>
+      <div class="sidebar-item" onclick="switchAdmin('admissions',this)">📝 Applications</div>
+      <div class="sidebar-section">Site</div>
+      <div class="sidebar-item" onclick="showPage('page-main')">🌐 View Website</div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="admin-main">
+
+      <!-- DASHBOARD -->
+      <div class="admin-panel active" id="admin-dashboard">
+        <div class="admin-header"><h2>Dashboard</h2><span style="font-size:0.82rem;color:var(--gray);">Welcome back, Admin</span></div>
+        <div class="stat-cards">
+          <div class="stat-mini"><h4 id="stat-students">0</h4><p>Enrolled Students</p></div>
+          <div class="stat-mini" style="border-left-color:var(--yellow-dark);"><h4 id="stat-notes">0</h4><p>Notes Uploaded</p></div>
+          <div class="stat-mini" style="border-left-color:var(--red);"><h4 id="stat-tests">0</h4><p>Tests Created</p></div>
+          <div class="stat-mini" style="border-left-color:#1a4a8a;"><h4 id="stat-apps">0</h4><p>New Applications</p></div>
+        </div>
+        <div class="admin-card">
+          <h3>Recent Activity</h3>
+          <div id="recent-activity" style="font-size:0.85rem;color:var(--gray);line-height:2;">Loading activity...</div>
+        </div>
+      </div>
+
+      <!-- UPLOAD NOTES -->
+      <div class="admin-panel" id="admin-upload-notes">
+        <div class="admin-header"><h2>Upload Notes / Study Material</h2></div>
+        <div class="admin-card">
+          <h3>Add New Note</h3>
+          <div class="admin-grid2">
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Subject *</label>
+              <select class="admin-select" id="note-subj">
+                <option>Computer Science</option><option>Mathematics</option><option>Urdu</option>
+                <option>General Knowledge</option><option>Islamiyat</option><option>Pakistan Studies</option>
+                <option>Indo-Pak History</option><option>Islamic History</option><option>Everyday Sciences</option>
+                <option>Quran Class</option><option>English / IELTS</option><option>Current Affairs</option>
+              </select>
+            </div>
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Note Title *</label>
+              <input class="admin-input" id="note-title" placeholder="e.g. Pakistan Studies Chapter 3 Notes" style="margin:0;">
+            </div>
+          </div>
+          <label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Description</label>
+          <textarea class="admin-textarea" id="note-desc" placeholder="Brief description of this note/material..."></textarea>
+          <label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Note Content / Text</label>
+          <textarea class="admin-textarea" id="note-content" placeholder="Paste full note content here, or describe the file being uploaded..." style="min-height:120px;"></textarea>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+            <div class="upload-zone" style="flex:1;min-width:200px;" onclick="document.getElementById('file-upload').click()">
+              <p>📎 Upload File (PDF/DOC)</p>
+              <small>Click to select file · Max 10MB</small>
+              <input type="file" id="file-upload" style="display:none;" accept=".pdf,.doc,.docx,.ppt,.pptx" onchange="fileSelected(this)">
+              <div id="file-name" style="margin-top:8px;font-size:0.8rem;color:var(--green-dark);font-weight:600;"></div>
+            </div>
+          </div>
+          <button class="admin-btn" onclick="uploadNote()" style="margin-top:12px;width:100%;">Upload Note</button>
+        </div>
+        <div class="admin-card">
+          <h3>Uploaded Notes</h3>
+          <table class="admin-table"><thead><tr><th>Title</th><th>Subject</th><th>Date</th><th>Action</th></tr></thead>
+          <tbody id="notes-table-body"></tbody></table>
+        </div>
+      </div>
+
+      <!-- DAILY NEWSPAPER -->
+      <div class="admin-panel" id="admin-upload-newspaper">
+        <div class="admin-header"><h2>Upload Daily Newspaper / Columns</h2></div>
+        <div class="admin-card">
+          <h3>Add Today's Material</h3>
+          <div class="admin-grid2">
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Type</label>
+              <select class="admin-select" id="np-type">
+                <option>Daily Newspaper</option><option>Editorial / Column</option><option>Current Affairs Summary</option><option>Weekly Digest</option>
+              </select>
+            </div>
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Title</label>
+              <input class="admin-input" id="np-title" placeholder="e.g. Dawn – March 31, 2025" style="margin:0;">
+            </div>
+          </div>
+          <label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Summary / Notes</label>
+          <textarea class="admin-textarea" id="np-summary" placeholder="Key highlights or important points..."></textarea>
+          <div class="upload-zone" onclick="document.getElementById('np-file').click()">
+            <p>📰 Upload Newspaper / PDF</p><small>PDF, image or link</small>
+            <input type="file" id="np-file" style="display:none;" accept=".pdf,.jpg,.png">
+            <div id="np-file-name" style="margin-top:6px;font-size:0.8rem;color:var(--green-dark);font-weight:600;"></div>
+          </div>
+          <button class="admin-btn" onclick="uploadNewspaper()" style="margin-top:12px;width:100%;">Publish</button>
+        </div>
+        <div class="admin-card"><h3>Published Material</h3>
+          <table class="admin-table"><thead><tr><th>Title</th><th>Type</th><th>Date</th><th>Action</th></tr></thead>
+          <tbody id="np-table-body"></tbody></table>
+        </div>
+      </div>
+
+      <!-- ANNOUNCEMENTS -->
+      <div class="admin-panel" id="admin-announcements">
+        <div class="admin-header"><h2>Announcements & Notices</h2></div>
+        <div class="admin-card">
+          <h3>Post New Announcement</h3>
+          <input class="admin-input" id="ann-title" placeholder="Announcement title *">
+          <textarea class="admin-textarea" id="ann-body" placeholder="Full announcement details..."></textarea>
+          <div class="admin-grid2">
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Category</label>
+              <select class="admin-select" id="ann-cat">
+                <option>General</option><option>Exam Notice</option><option>Holiday</option><option>Test Schedule</option><option>Admission</option>
+              </select>
+            </div>
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Priority</label>
+              <select class="admin-select" id="ann-priority"><option>Normal</option><option>Important</option><option>Urgent</option></select>
+            </div>
+          </div>
+          <button class="admin-btn" onclick="postAnnouncement()" style="width:100%;">Post Announcement</button>
+        </div>
+        <div class="admin-card"><h3>All Announcements</h3>
+          <div id="ann-admin-list"></div>
+        </div>
+      </div>
+
+      <!-- CREATE TEST -->
+      <div class="admin-panel" id="admin-create-test">
+        <div class="admin-header"><h2>Create Online Test</h2></div>
+        <div class="admin-card">
+          <h3>Test Details</h3>
+          <div class="admin-grid2">
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Test Title *</label>
+              <input class="admin-input" id="test-title" placeholder="e.g. GK Daily MCQs – March 31" style="margin:0;"></div>
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Subject</label>
+              <select class="admin-select" id="test-subj" style="margin:0;">
+                <option>General Knowledge</option><option>Pakistan Studies</option><option>Islamiyat</option>
+                <option>Mathematics</option><option>English / IELTS</option><option>Current Affairs</option>
+                <option>Computer Science</option><option>Everyday Sciences</option><option>Mixed</option>
+              </select>
+            </div>
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Time Limit (minutes)</label>
+              <input class="admin-input" id="test-time" type="number" value="30" min="5" style="margin:0;"></div>
+            <div><label style="font-size:0.8rem;color:var(--gray);display:block;margin-bottom:4px;">Total Marks</label>
+              <input class="admin-input" id="test-marks" type="number" value="20" min="1" style="margin:0;"></div>
+          </div>
+        </div>
+        <div class="admin-card">
+          <h3>Add Questions</h3>
+          <div id="questions-builder"></div>
+          <button class="admin-btn" onclick="addQuestion()" style="background:var(--gray);margin-top:8px;">+ Add Question</button>
+        </div>
+        <button class="admin-btn" onclick="publishTest()" style="width:100%;padding:12px;font-size:1rem;">Publish Test</button>
+      </div>
+
+      <!-- TEST RESULTS -->
+      <div class="admin-panel" id="admin-test-results">
+        <div class="admin-header"><h2>Test Results</h2></div>
+        <div class="admin-card"><h3>All Submissions</h3>
+          <table class="admin-table"><thead><tr><th>Student</th><th>Test</th><th>Score</th><th>Date</th><th>Status</th></tr></thead>
+          <tbody id="results-table-body"></tbody></table>
+        </div>
+      </div>
+
+      <!-- ENROLLMENTS -->
+      <div class="admin-panel" id="admin-enrollments">
+        <div class="admin-header"><h2>Student Enrollments</h2><button class="admin-btn" onclick="addStudentModal()">+ Add Student</button></div>
+        <div class="admin-card">
+          <table class="admin-table"><thead><tr><th>Name</th><th>Program</th><th>Phone</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="enrollments-table"></tbody></table>
+        </div>
+      </div>
+
+      <!-- APPLICATIONS -->
+      <div class="admin-panel" id="admin-admissions">
+        <div class="admin-header"><h2>New Applications</h2></div>
+        <div class="admin-card">
+          <table class="admin-table"><thead><tr><th>Name</th><th>Program</th><th>Phone</th><th>Date</th><th>Action</th></tr></thead>
+          <tbody id="applications-table"></tbody></table>
+        </div>
+      </div>
+
+    </div><!-- end admin-main -->
+  </div>
+</div>
+</div><!-- end page-admin -->
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal" id="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script>
+// ======== STATE ======== //
+let currentUser = null;
+let currentUserType = null;
+let loginTabType = 'student';
+let currentQuiz = null;
+let currentQIndex = 0;
+let quizAnswers = {};
+let quizTimer = null;
+let quizTimeLeft = 0;
+
+const DB = {
+  notes: [
+    {id:1,subject:'General Knowledge',title:'Top 100 GK MCQs – Pakistan',desc:'Important GK questions for CSS/PCS',content:'Covers Pak geography, constitution, history...',date:'2025-03-31',icon:'📘'},
+    {id:2,subject:'Pakistan Studies',title:'Constitution of Pakistan 1973',desc:'Full notes with amendments',content:'Part I: The State, Part II: Fundamental Rights...',date:'2025-03-30',icon:'📗'},
+    {id:3,subject:'Islamiyat',title:'Islamiyat Key Topics for CSS',desc:'Comprehensive Islamiyat notes',content:'Life of Prophet PBUH, Pillars of Islam...',date:'2025-03-29',icon:'📙'},
+    {id:4,subject:'Mathematics',title:'Basic Math MCQs Collection',desc:'500 solved math MCQs',content:'Algebra, Arithmetic, Geometry...',date:'2025-03-28',icon:'📒'},
+    {id:5,subject:'English / IELTS',title:'IELTS Writing Task 2 – Model Essays',desc:'20 model essays for band 7+',content:'Essay types, structures, vocabulary...',date:'2025-03-27',icon:'📓'},
+    {id:6,subject:'Current Affairs',title:'March 2025 Current Affairs',desc:'Complete monthly digest',content:'Pakistan political, economic, international events...',date:'2025-03-31',icon:'📰'},
+  ],
+  tests: [
+    {id:1,title:'Daily GK MCQs – March 31',subject:'General Knowledge',timeLimit:20,totalMarks:20,status:'active',questions:[
+      {q:'Who is the founder of Pakistan?',opts:['Allama Iqbal','Quaid-e-Azam Muhammad Ali Jinnah','Liaquat Ali Khan','Sir Syed Ahmed Khan'],correct:1},
+      {q:'What is the capital of Pakistan?',opts:['Lahore','Karachi','Islamabad','Peshawar'],correct:2},
+      {q:'Pakistan achieved independence in:',opts:['1946','1947','1948','1945'],correct:1},
+      {q:'The national language of Pakistan is:',opts:['Punjabi','English','Sindhi','Urdu'],correct:3},
+      {q:'Pakistan\'s largest city by population is:',opts:['Islamabad','Lahore','Quetta','Karachi'],correct:3},
+    ]},
+    {id:2,title:'Pak Studies Chapter 1 Test',subject:'Pakistan Studies',timeLimit:30,totalMarks:30,status:'active',questions:[
+      {q:'The Two-Nation Theory was mainly based on:',opts:['Economic differences','Cultural differences','Religious differences','Political differences'],correct:2},
+      {q:'Pakistan consists of how many provinces?',opts:['3','4','5','6'],correct:1},
+      {q:'The largest province by area is:',opts:['Punjab','Sindh','KPK','Balochistan'],correct:3},
+    ]},
+  ],
+  announcements: [
+    {id:1,title:'New CSS Batch Starting April 5',body:'Fresh batch for CSS/PMS comprehensive program begins April 5. Seats limited.',date:'2025-03-31',cat:'Admission',priority:'Important'},
+    {id:2,title:'IELTS Mock Test – This Sunday',body:'Free mock IELTS test for enrolled students. Bring roll number slip.',date:'2025-03-28',cat:'Test Schedule',priority:'Normal'},
+    {id:3,title:'LAT Preparations – Last Date April 2',body:'30-day intensive LAT program. Last enrollment date: April 2, 2025.',date:'2025-03-25',cat:'Admission',priority:'Urgent'},
+  ],
+  newspapers: [
+    {id:1,title:'Dawn – March 31, 2025',type:'Daily Newspaper',summary:'Budget session, IMF review, education policy updates.',date:'2025-03-31',icon:'📰'},
+    {id:2,title:'Key Editorials – This Week',type:'Editorial / Column',summary:'Analysis of civil service reform & economic challenges.',date:'2025-03-29',icon:'✍️'},
+  ],
+  enrollments: [
+    {id:1,name:'Ahmad Raza',program:'CSS / PMS',phone:'0300-1234567',status:'active'},
+    {id:2,name:'Sara Khan',program:'IELTS Preparation',phone:'0311-7654321',status:'active'},
+    {id:3,name:'Bilal Hussain',program:'One Paper MCQs',phone:'0322-9876543',status:'pending'},
+  ],
+  applications: [],
+  results: [],
+  questions_count: 1,
+  temp_questions: [],
+};
+
+// ======== UTILS ======== //
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 3000);
+}
+function openModal(html) {
+  document.getElementById('modal-content').innerHTML = html;
+  document.getElementById('modal-overlay').classList.add('open');
+}
+function closeModal(e) {
+  if(!e || e.target === document.getElementById('modal-overlay')) {
+    document.getElementById('modal-overlay').classList.remove('open');
+  }
+}
+function formatDate(d) {
+  return new Date(d||Date.now()).toLocaleDateString('en-PK',{day:'numeric',month:'short',year:'numeric'});
+}
+
+// ======== NAV ======== //
+function toggleNav() {
+  document.getElementById('nav-links').classList.toggle('open');
+}
+function closeNav() {
+  document.getElementById('nav-links').classList.remove('open');
+}
+function scrollToTop() {
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ======== LOGIN ======== //
+function setLoginTab(type, el) {
+  loginTabType = type;
+  document.querySelectorAll('.login-tab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('login-id').placeholder = type==='admin' ? 'Admin Username' : 'Student ID / Username';
+}
+function doLogin() {
+  const id = document.getElementById('login-id').value.trim();
+  const pass = document.getElementById('login-pass').value.trim();
+  if(!id||!pass){showToast('Please enter credentials');return;}
+  if(loginTabType === 'admin') {
+    if(id==='admin'&&pass==='hope2025') {
+      currentUser='Admin'; currentUserType='admin';
+      initAdmin(); showPage('page-admin');
+    } else { showToast('❌ Invalid admin credentials. Try admin / hope2025'); }
+  } else {
+    if(pass==='student123') {
+      currentUser=id; currentUserType='student';
+      document.getElementById('student-name').textContent = id;
+      document.getElementById('student-avatar').textContent = id.charAt(0).toUpperCase();
+      initStudent(); showPage('page-student');
+    } else { showToast('❌ Invalid credentials. Try any ID / student123'); }
+  }
+}
+function doLogout() {
+  currentUser=null; currentUserType=null;
+  showPage('page-login');
+  showToast('Logged out successfully');
+}
+
+// ======== MAIN WEBSITE ======== //
+function submitAdmission() {
+  const name=document.getElementById('f-name').value;
+  const phone=document.getElementById('f-phone').value;
+  const prog=document.getElementById('f-prog').value;
+  if(!name||!phone||!prog){showToast('Please fill all required fields');return;}
+  DB.applications.push({id:Date.now(),name,phone,program:prog,date:new Date().toISOString().split('T')[0]});
+  openModal(`<div style="text-align:center;padding:1rem;">
+    <div style="font-size:3rem;margin-bottom:1rem;">✅</div>
+    <h3>Application Submitted!</h3>
+    <p style="color:#666;margin:12px 0 6px;">Thank you, <strong>${name}</strong>!</p>
+    <p style="color:#666;font-size:0.85rem;margin-bottom:1rem;">We will contact you at <strong>${phone}</strong> within 24 hours.</p>
+    <a href="https://wa.me/923457345203?text=Hello! I just applied for ${encodeURIComponent(prog)} at HOPE Preparations." target="_blank" style="display:block;background:#25D366;color:white;padding:10px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:8px;">Confirm via WhatsApp</a>
+  </div>`);
+  ['f-name','f-fname','f-cnic','f-phone','f-email','f-qual','f-msg'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  document.getElementById('f-prog').selectedIndex=0;
+}
+
+// ======== STUDENT PORTAL ======== //
+function initStudent() {
+  renderNotes(); renderTests(); renderResults(); renderAnnouncementsPortal(); renderNewspaper();
+}
+function switchPTab(name,el) {
+  document.querySelectorAll('.ptab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.ptab-content').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('ptab-'+name).classList.add('active');
+}
+function renderNotes(filter='',search='') {
+  const grid = document.getElementById('notes-grid');
+  let notes = DB.notes.filter(n=>(!filter||n.subject===filter)&&(!search||n.title.toLowerCase().includes(search.toLowerCase())||n.subject.toLowerCase().includes(search.toLowerCase())));
+  grid.innerHTML = notes.length ? notes.map(n=>`
+    <div class="note-card">
+      <div class="note-icon">${n.icon}</div>
+      <h4>${n.title}</h4>
+      <div class="note-meta">${n.subject} · ${formatDate(n.date)}</div>
+      <p style="font-size:0.78rem;color:#666;margin-bottom:10px;">${n.desc}</p>
+      <button class="download-btn" onclick="downloadNote(${n.id})">⬇ Download / View</button>
+    </div>`).join('') : '<div class="empty-state"><p>No notes found.</p></div>';
+}
+function filterNotes() {
+  renderNotes(document.getElementById('subject-filter').value,document.getElementById('note-search').value);
+}
+function downloadNote(id) {
+  const n = DB.notes.find(x=>x.id===id);
+  if(!n)return;
+  openModal(`<h3>${n.icon} ${n.title}</h3>
+    <div style="background:#f0f7f0;border-radius:8px;padding:12px;margin:12px 0;font-size:0.85rem;line-height:1.7;color:#333;">${n.content}</div>
+    <div style="font-size:0.78rem;color:#666;margin-bottom:12px;">Subject: ${n.subject} · Date: ${formatDate(n.date)}</div>
+    <button onclick="window.print()" style="background:var(--green-dark);color:white;border:none;padding:9px 18px;border-radius:8px;cursor:pointer;font-weight:600;width:100%;">🖨 Print / Save as PDF</button>`);
+}
+function renderTests() {
+  const grid = document.getElementById('tests-grid');
+  grid.innerHTML = DB.tests.map(t=>`
+    <div style="background:white;border-radius:10px;border:1px solid #e0e0e0;padding:1.25rem;transition:.2s;" onmouseover="this.style.boxShadow='0 4px 20px rgba(0,0,0,.1)'" onmouseout="this.style.boxShadow='none'">
+      <div style="font-size:0.68rem;background:#e8f5e8;color:#1a6b1a;padding:3px 10px;border-radius:10px;display:inline-block;font-weight:700;margin-bottom:10px;">${t.subject}</div>
+      <h4 style="font-size:0.92rem;margin-bottom:6px;">${t.title}</h4>
+      <div style="font-size:0.78rem;color:#666;margin-bottom:12px;">⏱ ${t.timeLimit} mins · 📊 ${t.totalMarks} marks · ${t.questions.length} questions</div>
+      ${DB.results.find(r=>r.testId===t.id&&r.student===currentUser)
+        ? `<div style="background:#dcfce7;color:#15803d;padding:8px;border-radius:6px;font-size:0.82rem;font-weight:600;text-align:center;">✅ Completed — Score: ${DB.results.find(r=>r.testId===t.id&&r.student===currentUser).score}/${t.totalMarks}</div>`
+        : `<button onclick="startQuiz(${t.id})" style="background:var(--green-dark);color:white;border:none;padding:9px;border-radius:8px;width:100%;font-weight:700;cursor:pointer;font-size:0.85rem;">Start Test →</button>`
+      }
+    </div>`).join('') || '<div class="empty-state"><p>No tests available.</p></div>';
+}
+function startQuiz(id) {
+  currentQuiz = DB.tests.find(t=>t.id===id);
+  if(!currentQuiz)return;
+  currentQIndex=0; quizAnswers={};
+  quizTimeLeft = currentQuiz.timeLimit*60;
+  document.getElementById('test-list-view').style.display='none';
+  document.getElementById('test-taking-view').style.display='block';
+  document.getElementById('quiz-title').textContent=currentQuiz.title;
+  renderQuestion();
+  if(quizTimer)clearInterval(quizTimer);
+  quizTimer=setInterval(()=>{
+    quizTimeLeft--;
+    const m=Math.floor(quizTimeLeft/60),s=quizTimeLeft%60;
+    document.getElementById('quiz-timer').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    if(quizTimeLeft<=0){clearInterval(quizTimer);submitQuiz();}
+  },1000);
+}
+function renderQuestion() {
+  const q=currentQuiz.questions[currentQIndex];
+  const total=currentQuiz.questions.length;
+  document.getElementById('q-num').textContent=`Question ${currentQIndex+1} of ${total}`;
+  document.getElementById('q-counter').textContent=`${currentQIndex+1}/${total}`;
+  document.getElementById('q-text').textContent=q.q;
+  document.getElementById('quiz-progress').style.width=`${(currentQIndex/total)*100}%`;
+  document.getElementById('q-options').innerHTML=q.opts.map((o,i)=>`
+    <div class="option ${quizAnswers[currentQIndex]===i?'selected':''}" onclick="selectAnswer(${i})">
+      <div class="option-dot">${['A','B','C','D'][i]}</div>${o}
+    </div>`).join('');
+}
+function selectAnswer(i){quizAnswers[currentQIndex]=i;renderQuestion();}
+function nextQuestion(){if(currentQIndex<currentQuiz.questions.length-1){currentQIndex++;renderQuestion();}}
+function prevQuestion(){if(currentQIndex>0){currentQIndex--;renderQuestion();}}
+function cancelQuiz(){if(quizTimer)clearInterval(quizTimer);document.getElementById('test-list-view').style.display='block';document.getElementById('test-taking-view').style.display='none';}
+function submitQuiz() {
+  if(quizTimer)clearInterval(quizTimer);
+  let score=0;
+  currentQuiz.questions.forEach((q,i)=>{if(quizAnswers[i]===q.correct)score++;});
+  const total=currentQuiz.questions.length;
+  const pct=Math.round((score/total)*100);
+  DB.results.push({id:Date.now(),student:currentUser,testId:currentQuiz.id,testTitle:currentQuiz.title,score,total,pct,date:new Date().toISOString().split('T')[0]});
+  cancelQuiz();
+  renderTests(); renderResults();
+  openModal(`<div class="score-display">
+    <div style="font-size:2rem;margin-bottom:8px;">${pct>=70?'🎉':'📚'}</div>
+    <h2 style="color:${pct>=70?'var(--green-dark)':'var(--red)'};">${score}/${total}</h2>
+    <p>${pct}% — ${pct>=70?'Excellent! Well done.':pct>=50?'Good effort. Keep practicing!':'Keep studying hard!'}</p>
+  </div>
+  <h3 style="margin:1rem 0 8px;">Answer Review</h3>
+  ${currentQuiz.questions.map((q,i)=>`<div style="margin-bottom:10px;padding:10px;border-radius:8px;background:${quizAnswers[i]===q.correct?'#dcfce7':'#fdecea'};font-size:0.83rem;">
+    <strong>Q${i+1}: ${q.q}</strong><br>
+    Your answer: <em>${q.opts[quizAnswers[i]]||'Not answered'}</em> ${quizAnswers[i]===q.correct?'✅':'❌'}<br>
+    ${quizAnswers[i]!==q.correct?`Correct: <em style="color:#15803d;">${q.opts[q.correct]}</em>`:''}
+  </div>`).join('')}`);
+}
+function renderResults() {
+  const list=document.getElementById('results-list');
+  const myResults=DB.results.filter(r=>r.student===currentUser);
+  list.innerHTML=myResults.length?myResults.map(r=>`
+    <div class="result-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <div><h4 style="font-size:0.92rem;margin-bottom:3px;">${r.testTitle}</h4><div style="font-size:0.78rem;color:#666;">${formatDate(r.date)}</div></div>
+        <div style="text-align:right;"><div class="result-score" style="color:${r.pct>=70?'var(--green)':'var(--red)'};">${r.score}/${r.total}</div><div style="font-size:0.75rem;color:#666;">${r.pct}%</div></div>
+      </div>
+    </div>`).join('') : '<div class="empty-state"><p>No test results yet. Take a test to see results here.</p></div>';
+}
+function renderAnnouncementsPortal() {
+  const list=document.getElementById('announce-portal-list');
+  list.innerHTML=`<div class="announce-list">${DB.announcements.map(a=>`
+    <div class="announce-item" style="border-left-color:${a.priority==='Urgent'?'var(--red)':a.priority==='Important'?'var(--yellow-dark)':'var(--green)'};">
+      <div class="announce-date">${formatDate(a.date).split(' ').slice(0,2).join('<br>')}</div>
+      <div class="announce-body">
+        <h4>${a.title} ${a.priority!=='Normal'?`<span style="font-size:0.7rem;background:${a.priority==='Urgent'?'var(--red)':'var(--yellow)'};color:${a.priority==='Urgent'?'white':'var(--green-dark)'};padding:2px 8px;border-radius:8px;margin-left:6px;">${a.priority}</span>`:''}</h4>
+        <p>${a.body}</p>
+        <span style="font-size:0.72rem;color:#999;">${a.cat}</span>
+      </div>
+    </div>`).join('')}</div>`;
+}
+function renderNewspaper() {
+  const grid=document.getElementById('newspaper-grid');
+  grid.innerHTML=DB.newspapers.map(n=>`
+    <div class="note-card">
+      <div class="note-icon">${n.icon}</div>
+      <h4>${n.title}</h4>
+      <div class="note-meta">${n.type} · ${formatDate(n.date)}</div>
+      <p style="font-size:0.78rem;color:#666;margin-bottom:10px;">${n.summary}</p>
+      <button class="download-btn" onclick="viewNewspaper(${n.id})">📖 Read / Download</button>
+    </div>`).join('') || '<div class="empty-state"><p>No newspapers uploaded yet.</p></div>';
+}
+function viewNewspaper(id) {
+  const n=DB.newspapers.find(x=>x.id===id);
+  if(!n)return;
+  openModal(`<h3>${n.icon} ${n.title}</h3>
+    <div style="background:#fffbea;border-radius:8px;padding:12px;margin:12px 0;font-size:0.85rem;line-height:1.7;">${n.summary}</div>
+    <div style="font-size:0.78rem;color:#666;">Type: ${n.type} · ${formatDate(n.date)}</div>`);
+}
+
+// ======== ADMIN ======== //
+function initAdmin() {
+  updateDashStats(); renderAdminNotes(); renderAdminNewspaper(); renderAdminAnnouncements();
+  renderAdminEnrollments(); renderAdminApplications(); renderAdminResults();
+  renderQuestionsBuilder(); updateRecentActivity();
+}
+function switchAdmin(name,el) {
+  document.querySelectorAll('.sidebar-item').forEach(i=>i.classList.remove('active'));
+  document.querySelectorAll('.admin-panel').forEach(p=>p.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('admin-'+name).classList.add('active');
+}
+function updateDashStats() {
+  document.getElementById('stat-students').textContent=DB.enrollments.length;
+  document.getElementById('stat-notes').textContent=DB.notes.length;
+  document.getElementById('stat-tests').textContent=DB.tests.length;
+  document.getElementById('stat-apps').textContent=DB.applications.length;
+}
+function updateRecentActivity() {
+  document.getElementById('recent-activity').innerHTML=`
+    <div>📚 Note uploaded: "March 2025 Current Affairs" — Today</div>
+    <div>📢 Announcement posted: CSS Batch Starting April 5 — Today</div>
+    <div>👤 New application received: ${DB.applications.length} pending</div>
+    <div>📝 Tests created: ${DB.tests.length} active tests</div>
+  `;
+}
+function fileSelected(input){if(input.files[0])document.getElementById('file-name').textContent='✅ '+input.files[0].name;}
+function uploadNote() {
+  const subj=document.getElementById('note-subj').value;
+  const title=document.getElementById('note-title').value.trim();
+  const desc=document.getElementById('note-desc').value.trim();
+  const content=document.getElementById('note-content').value.trim();
+  if(!title){showToast('Please enter a title');return;}
+  const icons={'Computer Science':'💻','Mathematics':'🔢','Urdu':'📝','General Knowledge':'🌍','Islamiyat':'☪️','Pakistan Studies':'🇵🇰','Indo-Pak History':'🏛️','Islamic History':'📜','Everyday Sciences':'🔬','Quran Class':'📖','English / IELTS':'🗣️','Current Affairs':'📰'};
+  DB.notes.unshift({id:Date.now(),subject:subj,title,desc:desc||'Study material',content:content||'See attached file.',date:new Date().toISOString().split('T')[0],icon:icons[subj]||'📄'});
+  document.getElementById('note-title').value=''; document.getElementById('note-desc').value=''; document.getElementById('note-content').value=''; document.getElementById('file-name').textContent='';
+  renderAdminNotes(); updateDashStats(); showToast('✅ Note uploaded successfully!');
+}
+function renderAdminNotes() {
+  document.getElementById('notes-table-body').innerHTML=DB.notes.map(n=>`
+    <tr><td>${n.title}</td><td><span style="background:var(--green-light);color:var(--green-dark);padding:2px 8px;border-radius:8px;font-size:0.75rem;">${n.subject}</span></td><td>${formatDate(n.date)}</td>
+    <td><button onclick="deleteNote(${n.id})" style="background:none;border:1px solid var(--red);color:var(--red);padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75rem;">Delete</button></td></tr>`).join('');
+}
+function deleteNote(id){DB.notes=DB.notes.filter(n=>n.id!==id);renderAdminNotes();updateDashStats();showToast('Note deleted');}
+
+function uploadNewspaper() {
+  const title=document.getElementById('np-title').value.trim();
+  const type=document.getElementById('np-type').value;
+  const summary=document.getElementById('np-summary').value.trim();
+  if(!title){showToast('Please enter a title');return;}
+  const icons={'Daily Newspaper':'📰','Editorial / Column':'✍️','Current Affairs Summary':'📋','Weekly Digest':'📊'};
+  DB.newspapers.unshift({id:Date.now(),title,type,summary:summary||'Daily material uploaded.',date:new Date().toISOString().split('T')[0],icon:icons[type]||'📄'});
+  document.getElementById('np-title').value=''; document.getElementById('np-summary').value=''; document.getElementById('np-file-name').textContent='';
+  document.getElementById('np-file').addEventListener('change',function(){document.getElementById('np-file-name').textContent='✅ '+this.files[0]?.name;});
+  renderAdminNewspaper(); showToast('✅ Published successfully!');
+}
+document.getElementById('np-file').addEventListener('change',function(){document.getElementById('np-file-name').textContent='✅ '+(this.files[0]?.name||'');});
+function renderAdminNewspaper() {
+  document.getElementById('np-table-body').innerHTML=DB.newspapers.map(n=>`
+    <tr><td>${n.title}</td><td>${n.type}</td><td>${formatDate(n.date)}</td>
+    <td><button onclick="DB.newspapers=DB.newspapers.filter(x=>x.id!==${n.id});renderAdminNewspaper();showToast('Deleted');" style="background:none;border:1px solid var(--red);color:var(--red);padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75px;">Delete</button></td></tr>`).join('');
+}
+function postAnnouncement() {
+  const title=document.getElementById('ann-title').value.trim();
+  const body=document.getElementById('ann-body').value.trim();
+  if(!title||!body){showToast('Fill all fields');return;}
+  DB.announcements.unshift({id:Date.now(),title,body,cat:document.getElementById('ann-cat').value,priority:document.getElementById('ann-priority').value,date:new Date().toISOString().split('T')[0]});
+  document.getElementById('ann-title').value=''; document.getElementById('ann-body').value='';
+  renderAdminAnnouncements(); showToast('✅ Announcement posted!');
+}
+function renderAdminAnnouncements() {
+  const list=document.getElementById('ann-admin-list');
+  list.innerHTML=DB.announcements.map(a=>`
+    <div style="background:#f9f9f9;border-radius:8px;padding:12px;margin-bottom:10px;border-left:3px solid ${a.priority==='Urgent'?'var(--red)':'var(--green)'};">
+      <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:4px;">
+        <strong style="font-size:0.88rem;">${a.title}</strong>
+        <button onclick="DB.announcements=DB.announcements.filter(x=>x.id!==${a.id});renderAdminAnnouncements();showToast('Deleted');" style="background:none;border:none;color:var(--red);cursor:pointer;font-size:0.8rem;">✕</button>
+      </div>
+      <p style="font-size:0.8rem;color:#666;margin-bottom:4px;">${a.body}</p>
+      <span style="font-size:0.72rem;color:#999;">${a.cat} · ${a.priority} · ${formatDate(a.date)}</span>
+    </div>`).join('');
+}
+function renderQuestionsBuilder() {
+  const c=document.getElementById('questions-builder');
+  c.innerHTML=DB.temp_questions.map((q,i)=>`
+    <div style="background:#f5f7f5;border-radius:8px;padding:12px;margin-bottom:10px;">
+      <div style="font-size:0.78rem;color:#666;margin-bottom:6px;font-weight:600;">Question ${i+1}</div>
+      <input class="admin-input" value="${q.q}" oninput="DB.temp_questions[${i}].q=this.value" placeholder="Question text" style="margin-bottom:8px;">
+      ${q.opts.map((o,j)=>`
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:6px;">
+          <input type="radio" name="correct-${i}" ${q.correct===j?'checked':''} onchange="DB.temp_questions[${i}].correct=${j}" style="width:16px;flex-shrink:0;">
+          <input class="admin-input" value="${o}" oninput="DB.temp_questions[${i}].opts[${j}]=this.value" placeholder="Option ${['A','B','C','D'][j]}" style="margin:0;flex:1;">
+        </div>`).join('')}
+      <button onclick="DB.temp_questions.splice(${i},1);renderQuestionsBuilder();" style="background:none;border:none;color:var(--red);cursor:pointer;font-size:0.78rem;">✕ Remove</button>
+    </div>`).join('') || '<div style="text-align:center;color:#999;padding:1rem;font-size:0.85rem;">No questions added yet. Click "+ Add Question" below.</div>';
+}
+function addQuestion() {
+  DB.temp_questions.push({q:'',opts:['','','',''],correct:0});
+  renderQuestionsBuilder();
+}
+function publishTest() {
+  const title=document.getElementById('test-title').value.trim();
+  if(!title||DB.temp_questions.length===0){showToast('Add title and at least 1 question');return;}
+  DB.tests.push({id:Date.now(),title,subject:document.getElementById('test-subj').value,timeLimit:parseInt(document.getElementById('test-time').value)||30,totalMarks:parseInt(document.getElementById('test-marks').value)||20,status:'active',questions:JSON.parse(JSON.stringify(DB.temp_questions))});
+  DB.temp_questions=[];
+  document.getElementById('test-title').value='';
+  renderQuestionsBuilder(); updateDashStats(); showToast('✅ Test published successfully!');
+}
+function renderAdminResults() {
+  document.getElementById('results-table-body').innerHTML=DB.results.length?DB.results.map(r=>`
+    <tr><td>${r.student}</td><td>${r.testTitle}</td><td><strong>${r.score}/${r.total}</strong> (${r.pct}%)</td><td>${formatDate(r.date)}</td>
+    <td><span class="status-badge ${r.pct>=70?'status-active':r.pct>=50?'status-pending':'status-inactive'}">${r.pct>=70?'Passed':r.pct>=50?'Average':'Needs Work'}</span></td></tr>`).join(''):'<tr><td colspan="5" style="text-align:center;color:#999;padding:1.5rem;">No results yet.</td></tr>';
+}
+function renderAdminEnrollments() {
+  document.getElementById('enrollments-table').innerHTML=DB.enrollments.map(s=>`
+    <tr><td><strong>${s.name}</strong></td><td>${s.program}</td><td>${s.phone}</td>
+    <td><span class="status-badge status-${s.status}">${s.status}</span></td>
+    <td><button onclick="toggleStatus(${s.id})" style="background:none;border:1px solid #999;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75rem;">Toggle</button></td></tr>`).join('');
+}
+function toggleStatus(id){const s=DB.enrollments.find(x=>x.id===id);if(s){s.status=s.status==='active'?'inactive':'active';renderAdminEnrollments();}}
+function addStudentModal() {
+  openModal(`<h3>Add New Student</h3>
+    <input class="admin-input" id="ns-name" placeholder="Full Name" style="margin-bottom:10px;">
+    <input class="admin-input" id="ns-phone" placeholder="Phone" style="margin-bottom:10px;">
+    <select class="admin-select" id="ns-prog">
+      <option>CSS / PMS Full Program</option><option>IELTS Preparation</option><option>One Paper MCQs</option>
+    </select>
+    <button onclick="saveStudent()" style="background:var(--green-dark);color:white;border:none;padding:10px;border-radius:8px;width:100%;font-weight:700;cursor:pointer;margin-top:10px;">Add Student</button>`);
+}
+function saveStudent(){
+  const name=document.getElementById('ns-name')?.value.trim();
+  if(!name){showToast('Enter name');return;}
+  DB.enrollments.push({id:Date.now(),name,phone:document.getElementById('ns-phone')?.value||'N/A',program:document.getElementById('ns-prog')?.value||'General',status:'active'});
+  closeModal(); renderAdminEnrollments(); updateDashStats(); showToast('✅ Student added!');
+}
+function renderAdminApplications() {
+  document.getElementById('applications-table').innerHTML=DB.applications.length?DB.applications.map(a=>`
+    <tr><td>${a.name}</td><td>${a.program}</td><td>${a.phone}</td><td>${formatDate(a.date)}</td>
+    <td><button onclick="approveApp(${a.id})" style="background:var(--green-dark);color:white;border:none;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.75rem;margin-right:4px;">Approve</button>
+    <button onclick="DB.applications=DB.applications.filter(x=>x.id!==${a.id});renderAdminApplications();updateDashStats();" style="background:none;border:1px solid var(--red);color:var(--red);padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.75rem;">Reject</button></td></tr>`).join(''):'<tr><td colspan="5" style="text-align:center;color:#999;padding:1.5rem;">No pending applications.</td></tr>';
+}
+function approveApp(id){
+  const a=DB.applications.find(x=>x.id===id);
+  if(!a)return;
+  DB.enrollments.push({id:Date.now(),name:a.name,phone:a.phone,program:a.program,status:'active'});
+  DB.applications=DB.applications.filter(x=>x.id!==id);
+  renderAdminApplications(); renderAdminEnrollments(); updateDashStats(); showToast('✅ Student approved & enrolled!');
+}
+
+// Init subjects on main page
+document.addEventListener('DOMContentLoaded', () => {
+  const subjectsEl = document.querySelector('#courses + section .section-inner div[style]');
+  if(subjectsEl) {
+    const subjects = ['Computer Science','Urdu','Mathematics','General Knowledge','Islamiyat','Pakistan Studies','Indo-Pak History','Islamic History','Quran Class','Everyday Sciences','English Grammar','Current Affairs'];
+    subjectsEl.innerHTML = subjects.map(s=>`<span style="background:var(--white);border:1.5px solid var(--green);color:var(--green-dark);padding:8px 18px;border-radius:25px;font-size:0.85rem;font-weight:500;">${s}</span>`).join('');
+  }
+});
+</script>
+</body>
+</html>
